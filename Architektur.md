@@ -1,4 +1,4 @@
-![Architektur](resoruces/architekture.png)
+![Architektur](resources/architekture.png)
 
 ## Kommunikation
 1. Websockets/Signalr
