@@ -1,4 +1,4 @@
-![Logo](mudhub_logo.png)
+![Logo](resources/mudhub_logo.png)
 
 * [Home](home)
 * Projekt
