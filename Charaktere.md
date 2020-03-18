@@ -16,6 +16,8 @@ Vor Jahrtausenden lehnte sich eine Gruppe Elfen gegen ihren damaligen König auf
 ### Mensch:
 Menschen sind sehr vielseitig und individuell und siedeln sich in verschieden großen Städten und Dörfern überall im ganzen Land an. Sie haben mit Magie nichts am Hut, eher beschäftigen sie sich mit handwerklichen Dingen. Sie sind sehr gesellige Wesen und finden sich durchaus gerne in kleinen Grüppchen zusammen oder binden sich an einen anderen. Ihr Aussehen varriert von blondem bis schwarzem Haar, über kräftige oder schmale Staturen bis hin zu kräftigen Kriegern oder kleinen flinken Dieben. Ihre Fähigkeiten sind deshalb breit gefächert und sind eine Art "Allrounder".
 **Eigenschaften:** Kraft +2, Schnelligkeit +2, Schleichen +2, Intelligenz +1, Schleichen +1
+
+
 **Ausrüstung:** leichte oder schwere Rüstung inklusive Helm
 **Waffe**: Schwert und Schild, Bogen, Dolch
 
