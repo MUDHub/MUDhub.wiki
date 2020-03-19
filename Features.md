@@ -32,7 +32,7 @@
 * Man kann mit allen Ressourcen in einem Raum Interagieren
 * kann eine Wahrscheinlichkeit zum erscheinen eines Mobs haben
 
-####Halle/Fläche
+#### Halle/Fläche
 * kein eigenes Element, einzig für die Beschreibung der Spielwelt 
 * besteht aus mehreren räumen
 * Bsp.: Spieler betritt eine große Wiese, die beim Beschreiben als ein Element dargestellt wird, jedoch in zwei Räume eingeteilt wird, den vorderen und hinteren Teil, um so die Ressourcen auf mehrere Räume zu verteilen.
@@ -43,7 +43,7 @@
 #### Dungeon
 * Beschreibt die gesamte Spielwelt eines Universums
 
-####Laufen
+#### Laufen
 * man kann sich von Raum zu Raum bewegen
 * in einem Raum kann man sich nicht bewegen
 * Teleportation ermöglicht es in einen Raum zu gelangen der nicht an den aktuellen Raum angrenzt
