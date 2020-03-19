@@ -1,12 +1,3 @@
-|Begriff|Beschreibung|
+|Begriff|Beschreibung|Synonyme|
 |-|-|
-|__Kampf__||
-|Angriff||
-|Spezialangriff||
-|Abwehr||
-|Spezialabwehr||
-|Schnelligkeit||
-|__Soziale Interaktion/Grundattribute__|||
-|Geschicklichkeit||
-|Intelligenz/Charme||
-|Kraft||
+|Dungeon-Master|Erstellt und Konfiguriert den MUD|MUD-Master, Spiel-Master, Master|
