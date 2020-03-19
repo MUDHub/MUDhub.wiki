@@ -1,6 +1,7 @@
 ![Logo](resources/mudhub_logo.png)
 
 [Home](home)
+
 Projekt
 * [Rollenverteilung](Rollenverteilung)
 * [Marktanalyse](Marktanalyse)
