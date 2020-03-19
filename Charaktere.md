@@ -1,4 +1,3 @@
-# Charaktere
 |Skill|Beschreibung|Priorität|
 |-|-|-|
 |__Kampf__|||
@@ -20,8 +19,9 @@
 |Lebenspunkte||+++|
 |Aktionspunkte||+++|
 
+## Levelsystem
 
-
+Talentpunkte
 
 ## Rasse/Klasse
 ### Hochelf:
