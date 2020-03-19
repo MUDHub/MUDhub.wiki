@@ -19,6 +19,18 @@ Angriffe
 -	Auch Monster haben nur eine Rüstungsklasse + einen Angriffsbonus 
 -	Stärkere Monster -> mehr Trefferpunkte 
 -	Die Kämpfe bleiben durch die Erhöhung der Trefferpunkte der Monster und die Steigerung des Angriffsschadens der Charaktere gleichmäßig 
+
+Der Kampf
+Das Kampfsystem ist relativ einfach zu verstehen. Wenn es zu aggressiven Auseinandersetzungen mit Waffengewalt kommt, ändert sich der allgemeine Bewegungszyklus in den Rundenmodus. Die beteiligten Charaktere und Monster sind nacheinander am Zug. Die Reihenfolge bestimmt der Initiative-Wert. Dazu würfelt man mit einem W20 und addiert seinen Initiative-Bonus hinzu. Der Spieler (oder auch Spielleiter mit seinen Gegnern) der den höchsten Wert hat, darf in der Kamprunde beginnen. Danach folgt der mit dem zweit-höchsten Wert, dann der mit dem dritt-höchsten Wert usw.
+Bei gleicher Initiative wird ein Zufallswurf ausgeführt. Während einer Runde kann das Monster oder der Held unterschiedliche Aktionen ausführen. Jede Handlung benötigt einen bestimmten Zeitaufwand.
+Es gibt verschiedene Arten von Aktionen.
+	Bewegungsaktionen
+	Standardaktionen
+	Volle Aktionen
+	freie Aktionen
+Jedem Spieler stehen pro Kampfrunde eine Bewegungsaktion und eine Standardaktion zu. In welcher Reihefolge er sie einsetzt kann er frei entscheiden. Er kann auch auf die Standardaktion verzichten und stattdessen zwei Bewegungsaktionen machen. Anstatt der Bewegungsaktion und der Standardaktion kann der Spieler auch eine Volle Aktion machen. Freie Aktionen können immer gemacht werden.
+
+
 Monster 
 -	Kreaturen der Mythologien 
 -	Drachen: 
