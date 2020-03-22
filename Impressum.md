@@ -6,7 +6,7 @@ MUDhub Gruppe der DHBW Stuttgart Campus Horb
 Stuttgarter Straße 23
 72250 Freudenstadt
 ## Kontakt
-Telefon: [Telefonnummer]
+
 E-Mail: i18011@hb.dhbw-stuttgart.de
 ## EU-Streitschlichtung
 Die Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung (OS) bereit:
