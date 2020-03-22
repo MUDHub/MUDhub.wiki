@@ -1,6 +1,7 @@
 # Impressum
 ## Angaben gemäß § 5 TMG
-Paul Finkbeiner
+Paul Finkbeiner 
+
 MUDhub Gruppe der DHBW Stuttgart Campus Horb
 Stuttgarter Straße 23
 72250 Freudenstadt
@@ -24,7 +25,6 @@ Gesetzen bleiben hiervon unberührt. Eine diesbezügliche Haftung ist jedoch ers
 Kenntnis einer konkreten Rechtsverletzung möglich. Bei Bekanntwerden von entsprechenden
 Rechtsverletzungen werden wir diese Inhalte umgehend entfernen.
 ### Haftung für Links
- 2 / 4
 Unser Angebot enthält Links zu externen Websites Dritter, auf deren Inhalte wir keinen Einfluss haben.
 Deshalb können wir für diese fremden Inhalte auch keine Gewähr übernehmen. Für die Inhalte der
 verlinkten Seiten ist stets der jeweilige Anbieter oder Betreiber der Seiten verantwortlich. Die verlinkten
