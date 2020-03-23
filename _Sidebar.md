@@ -9,7 +9,7 @@ Projekt
 * [Glossar](Glossar)
 
 Prototyp
-* [Anforderungen an den Prototypen](Anforderungen an den Prototypen)
+* [Anforderungen an den Prototypen](Anforderungen_Prototypen)
 
 Design
 * [Architektur](Architektur)
