@@ -1,3 +1,96 @@
+# 1. Allgemeines
+## Multi User Dungeon
+Ein Multi User Dungeon (MUD) ist ein Textbasiertes Rollenspiel. Dabei werden alle Elemente der
+Spielwelt wie in einem Buch nur durch einen Text beschrieben, so dass der Spieler die Welt und die
+Geschichte mit seiner Phantasie erschafft und belebt. Ein Game Master oder auch Dungeon Master
+genannt, erstellt die Spielwelt auf einem Server, auf dem mehrere Spieler mit ihren selbst erstellten
+Charakteren zusammenspielen können.
+
+Die Vorgänger der heutigen MUDs sind die früheren Textadventures. Das erste Textadventure wurde
+Anfang der 1970er Jahre von Will Crowther entwickelt. Diese Adventures waren eine Anlehnung an
+seine Erfahrungen als Höhlenforscher und wurden erst später durch Donald Woods durch
+phantastische Elemente der Welt von J. R. R. Tolkiens _Herr der Ringe_ erweitert. Crowther und
+Woods nannten das Spiel ADVENT bzw. Adventure. Dies war namengebend für das Genre
+Adventurespiele.
+
+In den Jahren 1979 und 1980 besorgte sich Roy Trubshaw den Source-Code von ADVENT und
+entwickelte zusammen mit seinem Studienkollegen Richard Bartle von der Universität Essex in
+England, ein Mehrbenutzer-Adventure, welches in Echtzeit lief. Mit dem Namen des Spiels Multi-User-
+Dungeon prägten sie den Begriff MUD. Zu Beginn der MUDs wurden diese lediglich in
+Universitätsnetzen gespielt. Erst 1984 konnte Trubshaw und Bartle das Spiel unter den Namen MUD1
+bei CompServe USA und CompuNet Großbritannien platzieren, wo er enormen Zulauf erhielt.
+
+Diese rein auf Text basierten Spiele konnten sich gegen die modernen Rollenspiele, die mit immer
+technisch besser werdenden Grafiken die gesamte Spielwelt darstellen, nicht durchsetzen. Doch die
+Gemeinschaften hinter diesen Spielen sind gut strukturiert und der Zusammenhalt ist stark, denn ein
+Kernelement in einem MUD, ist der soziale Charakter. Denn die Spieler arbeiten und kämpfen
+gemeinsam, um die Aufgaben zu bewältigen, die sie immer tiefer in die Spielwelt eintauchen lasen
+und die komplexen Geschichten erzählt werden. So gibt es auch heute noch viele Spiele die in ihrer
+Vielfalt sehr Variieren.
+
+## Anforderungen an den Prototypen
+Der Prototyp sollte die Möglichkeit bereit stellen sich an dem MUD anzumelden, wozu eine
+Benutzerverwaltung notwendig ist. Nachdem der Spieler sich angemeldet hat, befindet er sich in
+einer Welt (einem MUD) und kann sich in diesem frei bewegen.
+
+Für den Prototypen ist es auch wichtig den sozialen Merkmalen solcher MUDs gerecht zu werden.
+Dafür ist die Implementierung eines Chats notwendig. Neben einem globalen Chat, um mit allen
+anderen Spielern des MUDs zu kommunizieren, wird auch pro Raum einen Chat geben. Damit hat
+jeder Spieler jederzeit zwei Chats zur Verfügung.
+
+Der Spieler kann sich frei in einer vorprogrammierten Welt bewegen, was bedeutet, dass er
+zwischen vordefinierten Räumen wechseln kann. Sobald er einen Raum verlässt, verlässt er auch den
+Raum-Chat und tritt dem neuen bei. So haben Spieler, die sich im gleichen Raum befinden die
+Möglichkeit sich miteinander zu verständigen.
+
+Jeder Raum besitzt eine Beschreibung und eine “Enter-Message“, welche dem Spieler beim Betreten
+eines Raumes angezeigt wird. Die Beschreibung wird dem Spieler angezeigt, sobald er sich in einem
+Raum über die Zugänge zu angrenzenden Räumen informieren möchte.
+
+Um mehrere Räume zu einem Gebiet zu ordnen, werden
+Gebiete als zweidimensionales Array aufgefasst. In den
+Zellen dieses Arrays werden die Räume gespeichert und
+über die Beziehung der angrenzenden Zellen werden die
+Raum-Beziehungen dargestellt.
+
+Jedes ”X” stellt hier ein Raum dar. Es muss nicht in jeder
+Zelle ein Raum sein.
+
+In der fertigen Anwendung wird es die Möglichkeit geben,
+dass der Dungeon-Master neue MUDs erzeugt und
+konfiguriert. Diese Möglichkeit wird es in dem Prototyp nicht
+geben. Nachdem sich ein Spieler eingeloggt hat, befindet sich er sich in einem durch den
+Programmierer erstellten MUD. Im Prototyp wird außerdem auf Unittests verzichtet.
+
+# 2. Übersicht über themenrelevante Applikationen
+Hauptsächlich wurde für die Recherche mud.de (Morgengrauen) genutzt. Bei Morgengrauen handelt
+es sich um ein deutschsprachiges MUD, welches in einem Fantasy-Setting spielt. Der Zugang wird
+über einen speziellen Software-MUD-Client oder über Telnet realisiert und ist unter mg.mud.de
+erreichbar. Gehostet wird Morgengrauen von NetCologne.
+
+Aardwolf spielt ebenfalls in einer Fantasy-Welt, holt aber im Gegensatz zu Morgengrauen mehr
+Inspiration von der realen Welt und ist englischsprachig. So ist die in-game Welt der Erdgeographie
+nachempfunden. Aardwolf bietet wie auch Morgengrauen die Option via Telnet zu spielen, als auch
+über einen der angebotenen Clients.
+
+# 3. Übersicht über IT-Spezifikationen
+Klassische Mud Server bauen in der Regel auf das Telnet Protokoll auf. Das Telnet Protokoll ist ein
+Textorientiertes Protokoll, welches auf dem TCP-Protokoll aufbaut. Dadurch ist es ideal für die Idee
+welches ein MUD umsetzten möchte, besitzt jedoch durch die reine Textbasierte Kommunikation
+auch Schwächen. Um komplexe Kommunikationen zu realisieren muss sowohl auf Client- als auch
+auf Serverseite ein Interpreter für die Kommunikation entwickelt werden. So können nur durch
+zusätzliche Kommunikationsschichten Informationen effektiv ausgetauscht werden. Deshalb haben
+wir uns für eine alternative Architektur entschieden, die unseren Anforderungen nach einem
+generischen MUD Server besser erfüllen.
+
+Die Technologie „SignalR“ von Microsoft wird für alle "Echtzeit"-Kommunikationen genutzt, wie z.B.
+der Chat oder auch die Steuerung des Charakters oder auch für Events, die vom Server zum Client
+geschickt werden sollen.
+
+Eine zusätzliche Representational-State-Transfer (REST) Web-API stellt alle mehr oder weniger
+persistenten Daten bereit, wie z.B. das Inventar des Charakters oder die Weltkarte aber auch das
+Konfigurieren eines MUDs lässt sich durch diese Schnittstelle sehr gut realisieren.
+
 # 4. Konkurrenzprodukte
 ## Soziale Komponenten der MUDs
 MUDs werden von den Spielern gerne als Chat-Medium benutzt. Es gibt je nach MUD verschiedene
