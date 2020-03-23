@@ -5,7 +5,6 @@
 Projekt
 * [Rollenverteilung](Rollenverteilung)
 * [Marktanalyse](Marktanalyse)
-  * [Historie](Historie)
 * [Glossar](Glossar)
 
 Prototyp
