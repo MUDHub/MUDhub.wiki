@@ -7,9 +7,6 @@ Projekt
 * [Marktanalyse](Marktanalyse)
 * [Glossar](Glossar)
 
-Prototyp
-* [Anforderungen an den Prototypen](Anforderungen_Prototypen)
-
 Design
 * [Architektur](Architektur)
 * [Features](Features)
