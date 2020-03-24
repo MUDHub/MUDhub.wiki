@@ -15,7 +15,7 @@ Design
   * [Kampfsystem](Kampfsystem)
 
 Testing
-*[Richtlinien](Richtlinien)
+* [Richtlinien](Richtlinien)
 
 [Impressum](Impressum)
     
