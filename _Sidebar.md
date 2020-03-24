@@ -14,5 +14,8 @@ Design
   * [Charaktere](Charaktere)
   * [Kampfsystem](Kampfsystem)
 
+Testing
+*[Richtlinien](Richtlinien)
+
 [Impressum](Impressum)
     
