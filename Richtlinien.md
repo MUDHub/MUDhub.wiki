@@ -39,7 +39,7 @@
 
     _Quelle: [Microsoft Docs](docs.microsoft.com/de-de/dotnet/core/testing/unit-testing-best-practices)_
 
-7. Inhalt der Testfälle
+7. __Inhalt der Testfälle__
 
     Der Inhalt der Tests soll möglichst einfach und übersichtlich aufgebaut sein. So sind mehrere Assert Anweisungen und 
     Verschachtelungen möglichst zu vermeiden. Auch die verwendeten Eingaben der Komponententests sollen so einfach wie 
