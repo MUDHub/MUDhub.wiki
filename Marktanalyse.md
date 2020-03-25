@@ -134,7 +134,7 @@ ein dazugehöriges Password. Um bei Verlust des Passwords ein Neues zu bekommen,
 aufgefordert eine E-Mail-Adresse einzugeben. Über diese E-Mail-Adresse kann der Spieler zu
 späterem Zeitpunkt ein neues Password bekommen.
 
-![Login-Use-Case](resources/login-Use-Case.png)
+![Login-Use-Case](resources/login_Use_Case.png)
 
 ## Umgebung und Landschaften
 Die Spielwelt der MUD's wird wie die Geschichte in einem Buch, allein durch Texte beschrieben, so
@@ -322,7 +322,7 @@ Zu den Erfahrungspunkten erhält der Spieler eine gewisse Anzahl an Gold.
 Die Anzahl der Erfahrungspunkte sowohl als auch die Menge an Gold ist abhängig von dem Level des
 Monsters.
 
-![Kampf_Ablauf](resources/kampf_ablauf.png)
+![Kampf_Ablauf](resources/kamp_ablauf.png)
 
 ## Levelsystem
 Für jede erfolgreich abgeschlossene Aufgabe oder Kampf erhält der Spieler Erfahrungspunkte (EP).
