@@ -53,7 +53,7 @@ Zellen dieses Arrays werden die Räume gespeichert und
 über die Beziehung der angrenzenden Zellen werden die
 Raum-Beziehungen dargestellt.
 
-Jedes ”X” stellt hier ein Raum dar. Es muss nicht in jeder
+Jedes 'X' stellt hier ein Raum dar. Es muss nicht in jeder
 Zelle ein Raum sein.
 
 In der fertigen Anwendung wird es die Möglichkeit geben,
