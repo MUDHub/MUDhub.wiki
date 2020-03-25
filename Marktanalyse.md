@@ -47,13 +47,15 @@ Jeder Raum besitzt eine Beschreibung und eine “Enter-Message“, welche dem Sp
 eines Raumes angezeigt wird. Die Beschreibung wird dem Spieler angezeigt, sobald er sich in einem
 Raum über die Zugänge zu angrenzenden Räumen informieren möchte.
 
+![Konzept-Raum_Relation](resources/konzept_raum_relation.png)
+
 Um mehrere Räume zu einem Gebiet zu ordnen, werden
 Gebiete als zweidimensionales Array aufgefasst. In den
 Zellen dieses Arrays werden die Räume gespeichert und
 über die Beziehung der angrenzenden Zellen werden die
 Raum-Beziehungen dargestellt.
 
-Jedes 'X' stellt hier ein Raum dar. Es muss nicht in jeder
+Jedes "X" stellt hier ein Raum dar. Es muss nicht in jeder
 Zelle ein Raum sein.
 
 In der fertigen Anwendung wird es die Möglichkeit geben,
@@ -61,6 +63,8 @@ dass der Dungeon-Master neue MUDs erzeugt und
 konfiguriert. Diese Möglichkeit wird es in dem Prototyp nicht
 geben. Nachdem sich ein Spieler eingeloggt hat, befindet sich er sich in einem durch den
 Programmierer erstellten MUD. Im Prototyp wird außerdem auf Unittests verzichtet.
+
+![Beispiel-Raum-Relation](resources/beispiel_raum_relation.png)
 
 # 2. Übersicht über themenrelevante Applikationen
 Hauptsächlich wurde für die Recherche mud.de (Morgengrauen) genutzt. Bei Morgengrauen handelt
@@ -74,6 +78,9 @@ nachempfunden. Aardwolf bietet wie auch Morgengrauen die Option via Telnet zu sp
 über einen der angebotenen Clients.
 
 # 3. Übersicht über IT-Spezifikationen
+
+![Architektur](resources/architektur.png)
+
 Klassische Mud Server bauen in der Regel auf das Telnet Protokoll auf. Das Telnet Protokoll ist ein
 Textorientiertes Protokoll, welches auf dem TCP-Protokoll aufbaut. Dadurch ist es ideal für die Idee
 welches ein MUD umsetzten möchte, besitzt jedoch durch die reine Textbasierte Kommunikation
@@ -126,6 +133,8 @@ wieder zurück zu kehren. Dazu erstellt jeder Spieler beim erstmaligen Spielen e
 ein dazugehöriges Password. Um bei Verlust des Passwords ein Neues zu bekommen, wird der Spieler
 aufgefordert eine E-Mail-Adresse einzugeben. Über diese E-Mail-Adresse kann der Spieler zu
 späterem Zeitpunkt ein neues Password bekommen.
+
+![Login-Use-Case](resources/login-Use-Case.png)
 
 ## Umgebung und Landschaften
 Die Spielwelt der MUD's wird wie die Geschichte in einem Buch, allein durch Texte beschrieben, so
@@ -250,6 +259,8 @@ zur gewählten Laufbahn des Charakters passen. Im Spiel Aardwolf gibt es vordefi
 Eigenschaften, für die jede Rasse unterschiedliche hohe Werte erhält. Hiermit werden einige Rassen
 für spezifische Klassen vorteilhafter.
 
+![Charakterauswahl-Use-Case_1](resources/charakterauswahl_1_Use_Case.png)
+
 Bei “Morgengrauen” hingegen wird nun zu Beginn ausschließlich die Rasse gewählt. Jede Rasse
 befindet sich in der ihr zugeordneten Startgilde um eine entsprechende charakterspezifische
 Grundausbildung zu ermöglichen. Im Laufe des Spiels begegnet man verschiedene Möglichkeiten
@@ -257,6 +268,8 @@ weiterführende Gilden, die die Klassen darstellen beizutreten. Sie dienen zur E
 eigenen Fähigkeiten. Hier sind die unterschiedlichen Voraussetzungen zu erfüllen und
 Beschränkungen einzuhalten. So ist nicht jede Gilde für jede Rasse geeignet. Des Weiteren muss bei
 der Wahl der Gilde sowohl die Komplexität, als auch die Stärken und Schwächen.
+
+![Charakterauswahl-Use-Case_2](resources/charakterauswahl_2_Use_Case.png)
 
 ## Kampfsystem
 Wenn es in MUDS’s zu einer Auseinandersetzung kommt, ändert sich der allgemeine
@@ -293,6 +306,8 @@ nehmen“ zu erwähnen. Solche Spezialattacken verursachen oft zusätzlichen Sch
 andere gefährliche Auswirkungen. Der Kampf gilt als beendet, sobald eine Partei übrige bleibt. Dabei
 ist es egal, ob die Gegner geflohen oder niedergeschlagen wurden.
 
+![Beispiel-Textbasierter-Kampf](resources/beispiel_textbasierter_kampf.png)
+
 Bei Online Versionen des Spiels werden Angriffe meistens automatisiert ausgeführt.
 An einem Beispiel der Seite http://www.aardwolf.com/ wird diese Art des Kampfsystems eingesetzt.
 
@@ -306,6 +321,8 @@ points). Die Erfahrungspunkte werden für den Levelaufstieg benötigt.
 Zu den Erfahrungspunkten erhält der Spieler eine gewisse Anzahl an Gold.
 Die Anzahl der Erfahrungspunkte sowohl als auch die Menge an Gold ist abhängig von dem Level des
 Monsters.
+
+![Kampf_Ablauf](resources/kampf_ablauf.png)
 
 ## Levelsystem
 Für jede erfolgreich abgeschlossene Aufgabe oder Kampf erhält der Spieler Erfahrungspunkte (EP).
