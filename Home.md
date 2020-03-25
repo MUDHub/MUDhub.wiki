@@ -1,1 +1,1 @@
-Welcome to the MUDhub wiki!
+Willkommen beim MUDhub wiki!

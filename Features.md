@@ -1,73 +1,25 @@
-# Einleitung
+# Raumsystem
+Das Raumsystem enthält die Anordnung der Räume, wobei ein solches Raumsystem eines von mehreren Gebieten im Spiel darstellt. Der Spieler kann von Raum zu Raum wandern und bei Betreten eines Raumes verschiedene Interaktionsmöglichkeiten zur Verfügung gestellt.
 
+# Umgebung und Landschaften
+Umgebung und Landschaften werden rein textuell beschrieben und von Raumsystemen dargestellt. Der Spieler kann sich in einer Umgebung in die Himmelsrichtungen bewegen und bekommt die Möglichkeit Ressourcen zu finden, mit vom Computer gesteuerten Figuren zu interagieren oder gegen sie oder Monster kämpfen 
 
+# Ressourcen und Gegenstände
+Neben den klassischen Ressourcen wie Währungsmittel, Wert- oder missionsrelevanten Gegenständen kann der Spieler sowohl Zaubertränke als auch andere konsumierbare Gegenstände, Waffen oder Ausrüstungen im Spiel finden oder bei einem Händler erwerben. Diese Ressourcen und Gegenstände sind im Inventar verstaut, das der Spieler jederzeit aufrufen und einsehen kann.
 
-## Spieler/Charakter
-#### Rasse/Klasse
+# Soziale Komponenten
+Mithilfe diverser Komponenten, wie einer Chat-Funktion, soll es den Spielern möglich sein miteinander zu kommunizieren und sich auszutauschen. Hierbei kann wahlweise mit den Spielern im selben Raum oder allen aktiven Spielern.
+ 
+# Login
+Um den Spielstand zu speichern meldet sich ein neuer Spieler mit einem Benutzername und einem Kennwort an. Optional kann auch eine E-Mail-Adresse angegeben werden, zu der das Passwort im Falle des Vergessens geschickt wird.
 
-#### Inventar
+# Charaktere
+Jeder Spieler kann bei erstmaligem Betreten eines MUDs einen individuellen Charakter erstellen. Hierbei kann er seine Rasse wählen. Je nach Wahl erhält der Charakter unterschiedliche Attribute, Fähigkeiten und Kampfverhalten. Durch das Sammeln von Erfahrungspunkten kann der Charakter einen höheren Level erreichen und somit weitere Fähigkeiten freischalten.
 
-#### Ausrüstung
+# Kämpfe
+In einigen Räumen besteht die Möglichkeit gegen NPC’s zu kämpfen und durch Sieg Erfahrungspunkte, Ressourcen oder Gegenstände zu sammeln.
 
+# Abenteuer/Quests
+Ziel des Spiels ist das Bestehen von Abenteuern, wobei die Inhalte, Schwierigkeitsgrade und Dauer der Einzelnen sich gänzlich unterscheiden.
 
-
-## weitere Charakter
-
-#### Mobs
-
-#### NPC
-
-## Kämpfe
-#### Fähigkeiten/Eigenschaften
-#### Zaubersprüche?
-
-## Umgebung/Landschaft
-
-#### Raum
-* wird mit Textelementen beschrieben
-* besitzt Ausgänge die zu andern Räumen führt
-* einheitliche Grundfläche eines Viereck
-* 6 mögliche Ausgänge (osten/süden/westen/norden/oben/unten)
-* In Räume können Gegenstände/NPC/Mobs sein
-* Man kann mit allen Ressourcen in einem Raum Interagieren
-* kann eine Wahrscheinlichkeit zum erscheinen eines Mobs haben
-
-#### Halle/Fläche
-* kein eigenes Element, einzig für die Beschreibung der Spielwelt 
-* besteht aus mehreren räumen
-* Bsp.: Spieler betritt eine große Wiese, die beim Beschreiben als ein Element dargestellt wird, jedoch in zwei Räume eingeteilt wird, den vorderen und hinteren Teil, um so die Ressourcen auf mehrere Räume zu verteilen.
-
-#### Städte und Gebiete
-* Mehrere Räume und Flächen werden als Gebiet zusammen gefasst
-
-#### Dungeon
-* Beschreibt die gesamte Spielwelt eines Universums
-
-#### Laufen
-* man kann sich von Raum zu Raum bewegen
-* in einem Raum kann man sich nicht bewegen
-* Teleportation ermöglicht es in einen Raum zu gelangen der nicht an den aktuellen Raum angrenzt
-
-#### Währung und Läden
-* Gold als Währungsmittel
-* bei Interaktion mit bestimmten NPC's kann man Items kaufen/verkaufen
-
-## Social _Moris_
-
-### Welt Chat
-Kann implementiert werden.
-Zwei Möglichkeiten
-1. Ein Chat pro MUD
-2. Ein Chat pro Raum und ein globaler Chat
-
-### Privater Chat
-Es kann ein privater Chat mit einem Mitspieler aufgemacht werden. Nur optional. Ich wäre dagegen
-
-### Voicechat?
-Für uns zu aufwändig
-
-### Gilden
-Unterschied zu Rasse/Klasse
-
-## Zeit
-
+Der MUD Master kann während des Spiels Abenteuer interaktiv starten und nach Abschluss den Spielern Belohnungen zuweisen.
