@@ -23,7 +23,7 @@ __Markanalyse__
 - [Sozial](sozial)
 - [Kampfsystem](kampf)
 - [Abenteuer](abenteuer)
-- [IT Spezifikation](it spezifikation)
+- [IT Spezifikation](it_spezifikation)
 - [Alternative MUDs](produkte)
 
 [Glossar](glossar)
