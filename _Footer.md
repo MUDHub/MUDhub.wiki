@@ -2,4 +2,4 @@
 
 Software-Engineering Projekt an der DHBW-Stuttgart Campus Horb
 
-[Impressum](Impressum)
+[Impressum](impressum)

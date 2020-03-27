@@ -1,4 +1,4 @@
-# Richtlinien
+# Testing Richtlinien
 1.  __Wer testet?__
 
     Jeder testet seinen eigenen Code. Hierfür bietet sich das Behavior-Driven-Development an. Hier werden vor der 

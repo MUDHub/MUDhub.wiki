@@ -1,22 +1,31 @@
 ![Logo](resources/mudhub_logo.png)
 
-[Home](home)
+[Übersicht](home)
 
-Projekt
-* [Rollenverteilung](Rollenverteilung)
-* [Marktanalyse](Marktanalyse)
-* [Glossar](Glossar)
+__Projekt__
+- [Rollenverteilung](project/rollenverteilung)
+- [Testing Richtlinien](project/testing)
+- [Dokuementations Richtlininien(TODO)]()
 
-Design
-* [Architektur](Architektur)
-* [Features_old](Features_old)
-* [Features](Features)
-  * [Quests](Quests)
-  * [Charaktere](Charaktere)
-  * [Kampfsystem](Kampfsystem)
+__Design__
+- Server
+  - [Abenteuer](abenteuer)
+- Client
+- [Features](features)
+- [Charaktere](charaktere)
+- [Prototyp](prototype)
 
-Testing
-* [Richtlinien](Richtlinien)
+__Markanalyse__
+- [Allgemein](marktanalyse/allgemein)
+- [Umgebung](marktanalyse/umgebung)
+- [Inventar](marktanalyse/inventar)
+- [Charakter](marktanalyse/charakter)
+- [Sozial](marktanalyse/sozial)
+- [Kampfsystem](marktanalyse/kampf)
+- [Abenteuer](marktanalyse/abenteuer)
+- [IT Spezifikation](marktanalyse/it-spezifikation)
+- [Alternative MUDs](marktanalyse/produkte)
+
+[Glossar](glossar)
 
 [Impressum](Impressum)
-    
