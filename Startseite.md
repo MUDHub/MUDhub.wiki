@@ -7,3 +7,5 @@ __Projekt:__ Neben der Rollenverteilung innerhalb des Projektes sind verschieden
 __Design:__ Verschiedenste Blickwinkel auf unsere Anwendung werden hier näher beschrieben. Neben dem Prototypen werden sowohl die Architekturen auf Seiten der Server und Clients in diesem Abschnitt näher beschrieben.
 
 __Marktanalyse:__ Zu Beginn des Projektes wurde eine Marktanalyse durchgeführt um den aktuellen Stand auf dem Markt in Erfahrung zu bringen.
+
+__Glossar:__ Für eine reibungslose Kommunikation untereinander und mit externen wurde ein Glossar angelegt, welches alle MUD spezifischen Wörter und Begriffe erläutert. Dadurch wird das Risiko für Missverständnisse reduziert.
