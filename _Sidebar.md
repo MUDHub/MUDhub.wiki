@@ -3,8 +3,8 @@
 [Übersicht](home)
 
 __Projekt__
-- [Rollenverteilung](project/rollenverteilung)
-- [Testing Richtlinien](project/testing)
+- [Rollenverteilung](rollenverteilung)
+- [Testing Richtlinien](testing)
 - [Dokuementations Richtlininien(TODO)]()
 
 __Design__
