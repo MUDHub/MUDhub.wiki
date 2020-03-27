@@ -16,15 +16,15 @@ __Design__
 - [Prototyp](prototype)
 
 __Markanalyse__
-- [Allgemein](marktanalyse/allgemein)
-- [Umgebung](marktanalyse/umgebung)
-- [Inventar](marktanalyse/inventar)
-- [Charakter](marktanalyse/charakter)
-- [Sozial](marktanalyse/sozial)
-- [Kampfsystem](marktanalyse/kampf)
-- [Abenteuer](marktanalyse/abenteuer)
-- [IT Spezifikation](marktanalyse/it-spezifikation)
-- [Alternative MUDs](marktanalyse/produkte)
+- [Allgemein](allgemein)
+- [Umgebung](umgebung)
+- [Inventar](inventar)
+- [Charakter](charakter)
+- [Sozial](sozial)
+- [Kampfsystem](kampf)
+- [Abenteuer](abenteuer)
+- [IT Spezifikation](it-spezifikation)
+- [Alternative MUDs](produkte)
 
 [Glossar](glossar)
 
