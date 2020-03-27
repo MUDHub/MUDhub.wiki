@@ -4,6 +4,6 @@ Dieses Wiki dient dem Informationsfluss innerhalb der Projektgruppe durch den sc
 
 __Projekt:__ Neben der Rollenverteilung innerhalb des Projektes sind verschiedene Richtlinien aufgeführt, die sich sowohl auf das Testing als auch auf das Dokumentieren der Software bezieht.
 
-__Design:__ 
+__Design:__ Verschiedenste Blickwinkel auf unsere Anwendung werden hier näher beschrieben. Neben dem Prototypen werden sowohl die Architekturen auf Seiten der Server und Clients in diesem Abschnitt näher beschrieben.
 
-__Marktanalyse:__ 
+__Marktanalyse:__ Zu Beginn des Projektes wurde eine Marktanalyse durchgeführt um den aktuellen Stand auf dem Markt in Erfahrung zu bringen.
