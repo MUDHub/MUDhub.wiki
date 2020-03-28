@@ -1,6 +1,6 @@
 ![Logo](resources/mudhub_logo.png)
 
-[Startseite](Startseite)
+[Startseite](Home)
 
 __Projekt__
 - [Rollenverteilung](rollenverteilung)
