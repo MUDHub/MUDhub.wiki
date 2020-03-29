@@ -4,6 +4,7 @@
 |Angriff|Der Angriff ist eine Eigenschaft eines Charakters. Sie beschreibt wie viel Schaden der Charakter einem Gegner bei einem Angriff zufügen kann.|
 |Ausrüstung|Ist ein Gegenstand den der Spieler ausrüsten kann, um die Eigenschaften des Charakters zu erhöhen. Der Charakter kann dabei von der gleichen Art an Ausrüstung, zum Beispiel ein Helm, nur einmal Ausrüsten.|
 |Charaktererstellung|Der Spieler erstellt einen Charakter speziell für einen MUD.|
+|Charakterrasse|Der Spieler kann bei der Charaktererstellung aussuchen, welcher Klasse er angehört. Eine Klasse verstärkt einige Eigenschaften und kann im Gegenzug andere verringern.|
 |Chat|In dem Chat kann der Spieler mit den anderen Spieler kommunizieren. Dabei wird unterschieden zwischen einem globalen, jeder Spieler auf dem MUD bekommt die Nachricht, und einem lokalen, jeder Spieler in dem gleichen Raum bekommt die Nachricht.|
 |Eigenschaften|Jeder Charakter hat X Grundeigenschaften, diese beschreiben die Stärken und Schwächen des Charakters. Die Grundeigenschaften sind Angriff, Abwehr, Geschicklichkeit, Lebenspunkte, Aktionspunkte.
 |Erfahrungspunkte (EP)| Der Charakter erhält durch das interagieren mit der Welt Erfahrungspunkte, beim erreichen des Maximums steigt er ein Level auf.|
@@ -12,7 +13,6 @@
 |Goldmünzen|Dient als Währung in dem MUD's.|
 |Inventar|In dem Inventar werden die Gegenstände die der Charakter mit sich trägt abgelegt.|
 |Konsumgegenstände|Diese Gegenstände können vom Spieler verbraucht werden, dabei steigern sie die Eigenschaften oder stellen diese wieder her. Beim Konsumieren verschwindet der Gegenstand aus dem Inventar.|
-|Klassen|Der Spieler kann bei der Charaktererstellung aussuchen, welcher Klasse er angehört. Eine Klasse verstärkt einige Eigenschaften und kann im Gegenzug andere verringern.|
 |Lebenspunkte (LP)|Die Lebenspunkte ist eine Eigenschaft eines Charakters. Dieser Wert ist variabel und besitzt ein Maximalwert. Beim Essen oder trinken von Konsumgegenstände steigt der Wert. Im Kampf sinkt dieser Wert. Fällt der Wert auf Null so stirbt der Spieler.|
 |Level (lvl)|Erreicht der Spieler das gesetzte Maximum an Erfahrungspunkt, so steigt er ein Level auf und die Erfahrungspunkte werden auf Null zurück gesetzt. Bei einem Level aufstieg kann der Spieler die Eigenschaften des Charakter verbessern.|
 |Login|Der Spieler meldet sich mit registriertem Benutzername und Passwort auf dem Server an und kann anschließend ein MUD auswählen in dem er spielt.|
