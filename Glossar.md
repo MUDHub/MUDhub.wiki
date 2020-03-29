@@ -1,6 +1,5 @@
 |Begriff|Beschreibung|
 |-|-|
-
 |Ausrüstung|Ist ein Gegenstand den der Spieler ausrüsten kann, um die Eigenschaften des Charakters zu erhöhen. Der Charakter kann dabei von der gleichen Art an Ausrüstung, zum Beispiel ein Helm, nur einmal Ausrüsten.|
 |Benutzer|...|
 |Chatkonsole|...|
