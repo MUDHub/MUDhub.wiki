@@ -27,5 +27,7 @@
 |Registrieren|Ein neuer Spieler erstellt mit einem Benutzername und Passwort ein neues individuelles Konto auf dem Server. Nach dem registrieren kann er einem MUD beitreten und einen Charakter erstellen.|
 |Wertgegenstände|Die Wertgegenstände haben keinen besonderen Einfluss auf den Charakter. Der Spieler kann sie gegen Goldmünzen verkaufen.|
 |Interaktionskonsole|...|
+|Chatkonsole|...|
 |Ressourcen|....|
+
 
