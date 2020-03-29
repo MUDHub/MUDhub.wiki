@@ -4,14 +4,14 @@
 |Benutzer|Der Spieler kann sich mit einem neuen Benutzeraccount registrieren oder sich mit einem vorhandenen anmelden. Mit einem Benutzerkonto kann der Spieler sich mit den MUD's verbinden und Charakter erstellen oder mit vorhanden Charakter weiter spielen|
 |Chatkonsole|In dem Chat kann der Spieler mit den anderen Spieler kommunizieren. Dabei wird unterschieden zwischen einem globalen, jeder Spieler auf dem MUD bekommt die Nachricht, und einem lokalen, jeder Spieler in dem gleichen Raum bekommt die Nachricht.|
 |Charakter|Ein Charakter ist die individualisierte Spielfigur welche der Spieler in den MUD's steuert.|
-|Charakterrasse|Der Spieler kann bei der Charaktererstellung aussuchen, welcher Klasse er angehört. Eine Klasse verstärkt einige Eigenschaften und kann im Gegenzug andere verringern.|
+|Charakterrasse|Der Spieler kann bei der Charaktererstellung aussuchen, welcher Rasse er angehört. Eine Rasse verstärkt einige Eigenschaften und kann im Gegenzug andere verringern.|
 |Eigenschaften|Jeder Charakter hat X Grundeigenschaften, diese beschreiben die Stärken und Schwächen des Charakters. Die Grundeigenschaften sind Angriff, Abwehr, Geschicklichkeit, Lebenspunkte, Aktionspunkte.|
 |Enter-Message|Wenn ein Spieler ein Raum betritt, dann erscheint eine Nachricht in dem lokalen Chat, für die Spieler die sich bereits in dem Raum befinden.|
 |Erfahrungspunkte (EP)| Der Charakter erhält durch das interagieren mit der Welt Erfahrungspunkte, beim erreichen des Maximums steigt er ein Level auf.|
 |Gegenstände|Gegenstände sind eine Untergruppe von Ressourcen. Sie werden in Konsumgegenstände und Wertgegenstände unterteilt.|
 |Geschicklichkeit|Die Geschicklichkeit ist eine Eigenschaft eines Charakters. Je höher umso wahrscheinlicher gelingen grazile Aktionen wie Schleichen.|
 |Goldmünzen|Dient als Währung in dem MUD's.|
-|Interaktionskonsole|Eine Konsole über die der Spieler seinen Charak|
+|Interaktionskonsole|Eine Konsole über die der Spieler seinen Charakter steuert.|
 |Inventar|In dem Inventar werden die Gegenstände die der Charakter mit sich trägt abgelegt.|
 |Konsumgegenstände|Diese Gegenstände können vom Spieler verbraucht werden, dabei steigern sie die Eigenschaften oder stellen diese wieder her. Beim Konsumieren verschwindet der Gegenstand aus dem Inventar.|
 |Lebenspunkte (LP)|Die Lebenspunkte ist eine Eigenschaft eines Charakters. Dieser Wert ist variabel und besitzt ein Maximalwert. Beim Essen oder trinken von Konsumgegenstände steigt der Wert. Im Kampf sinkt dieser Wert. Fällt der Wert auf Null so stirbt der Spieler.|
