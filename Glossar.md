@@ -3,6 +3,9 @@
 |Abwehr|Die Abwehr ist eine Eigenschaft eines Charakters. Sie beschreibt wie viel Schaden der Charakter blockieren kann, wenn er angegriffen wird.|
 |Angriff|Der Angriff ist eine Eigenschaft eines Charakters. Sie beschreibt wie viel Schaden der Charakter einem Gegner bei einem Angriff zufügen kann.|
 |Ausrüstung|Ist ein Gegenstand den der Spieler ausrüsten kann, um die Eigenschaften des Charakters zu erhöhen. Der Charakter kann dabei von der gleichen Art an Ausrüstung, zum Beispiel ein Helm, nur einmal Ausrüsten.|
+|Benutzer|...|
+|Chatkonsole|...|
+|Charakter|...|
 |Charaktererstellung|Der Spieler erstellt einen Charakter speziell für einen MUD.|
 |Charakterrasse|Der Spieler kann bei der Charaktererstellung aussuchen, welcher Klasse er angehört. Eine Klasse verstärkt einige Eigenschaften und kann im Gegenzug andere verringern.|
 |Chat|In dem Chat kann der Spieler mit den anderen Spieler kommunizieren. Dabei wird unterschieden zwischen einem globalen, jeder Spieler auf dem MUD bekommt die Nachricht, und einem lokalen, jeder Spieler in dem gleichen Raum bekommt die Nachricht.|
@@ -11,6 +14,7 @@
 |Gegenstände|Gegenstände sind Objekte die der Spieler in der Welt einsammeln, von Monstern erbeuten oder sich durch Aufgaben/Quests verdienen kann. Sie werden in drei Kategorien unterteilt, in Ausrüstung, Konsumgegenstände und Wertgegenstände.|
 |Geschicklichkeit|Die Geschicklichkeit ist eine Eigenschaft eines Charakters. Je höher umso wahrscheinlicher gelingen grazile Aktionen wie Schleichen.|
 |Goldmünzen|Dient als Währung in dem MUD's.|
+|Interaktionskonsole|...|
 |Inventar|In dem Inventar werden die Gegenstände die der Charakter mit sich trägt abgelegt.|
 |Konsumgegenstände|Diese Gegenstände können vom Spieler verbraucht werden, dabei steigern sie die Eigenschaften oder stellen diese wieder her. Beim Konsumieren verschwindet der Gegenstand aus dem Inventar.|
 |Lebenspunkte (LP)|Die Lebenspunkte ist eine Eigenschaft eines Charakters. Dieser Wert ist variabel und besitzt ein Maximalwert. Beim Essen oder trinken von Konsumgegenstände steigt der Wert. Im Kampf sinkt dieser Wert. Fällt der Wert auf Null so stirbt der Spieler.|
@@ -25,9 +29,10 @@
 |Raum|Die fiktive Welt wird in viele kleine Räume unterteilt. Der Spieler kann mit den Gegenständen und Spielern in einem Raum interagieren, jedoch nicht mit denen aus anderen Räumen. Er kann sich von dem Raum in dem er sich aktuell befindet in die umliegenden Räume bewegen, um sich so durch die Welt zu bewegen.|
 |Raumchat|Jeder Raum hat einen eigenen Chat. Nur die Spieler die sich in diesem Raum befinden, empfangen die gesendeten Nachrichten in diesem Raum.|
 |Registrieren|Ein neuer Spieler erstellt mit einem Benutzername und Passwort ein neues individuelles Konto auf dem Server. Nach dem registrieren kann er einem MUD beitreten und einen Charakter erstellen.|
-|Wertgegenstände|Die Wertgegenstände haben keinen besonderen Einfluss auf den Charakter. Der Spieler kann sie gegen Goldmünzen verkaufen.|
-|Interaktionskonsole|...|
-|Chatkonsole|...|
 |Ressourcen|....|
+|Wertgegenstände|Die Wertgegenstände haben keinen besonderen Einfluss auf den Charakter. Der Spieler kann sie gegen Goldmünzen verkaufen.|
+
+
+
 
 
