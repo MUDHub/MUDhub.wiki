@@ -5,7 +5,7 @@
 __Projekt__
 - [Rollenverteilung](rollenverteilung)
 - [Testing Richtlinien](testing)
-- [Dokumentation Richtlinien(TODO)]()
+- [Dokumentation Richtlinien(TODO)](dokumentation)
 
 __Design__
 - Server
