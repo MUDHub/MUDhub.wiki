@@ -26,4 +26,5 @@
 |Raumchat|Jeder Raum hat einen eigenen Chat. Nur die Spieler die sich in diesem Raum befinden, empfangen die gesendeten Nachrichten in diesem Raum.|
 |Registrieren|Ein neuer Spieler erstellt mit einem Benutzername und Passwort ein neues individuelles Konto auf dem Server. Nach dem registrieren kann er einem MUD beitreten und einen Charakter erstellen.|
 |Wertgegenstände|Die Wertgegenstände haben keinen besonderen Einfluss auf den Charakter. Der Spieler kann sie gegen Goldmünzen verkaufen.|
+|Interaktionskonsole|...|
 
