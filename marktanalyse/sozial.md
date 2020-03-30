@@ -33,4 +33,4 @@ ein dazugehöriges Password. Um bei Verlust des Passwords ein Neues zu bekommen,
 aufgefordert eine E-Mail-Adresse einzugeben. Über diese E-Mail-Adresse kann der Spieler zu
 späterem Zeitpunkt ein neues Password bekommen. 
 
-![Login-Use-Case](/marktanalyse/resources/login.png)
+![Login-Use-Case](marktanalyse/resources/login.png)
