@@ -1,4 +1,6 @@
-# Server Projektstruktur
+# Server 
+
+## Projektstruktur
 
 Der Server wird in 3(+1) C# Projekte aufgeteilt.
 
@@ -19,3 +21,7 @@ Die einzelnen Projekte besitzen den Namespace:
  - TODO: Unter Namespaces beschreiben
 
 - **MUDhub.Server.Tests.\***(_optional_): Das xUnit Testprojekt für den Server, kann die API Schnittstellen Unittesten.
+
+## Klassen Architektur
+
+![Klassen Architektur](resources/server_klassen_specs.png)
