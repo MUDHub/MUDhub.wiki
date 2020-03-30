@@ -34,7 +34,7 @@ nehmen“ zu erwähnen. Solche Spezialattacken verursachen oft zusätzlichen Sch
 andere gefährliche Auswirkungen. Der Kampf gilt als beendet, sobald eine Partei übrige bleibt. Dabei
 ist es egal, ob die Gegner geflohen oder niedergeschlagen wurden.
 
-![Beispiel-Textbasierter-Kampf](/resources/beispiel_textbasierter_kampf.png)
+![Beispiel-Textbasierter-Kampf](marktanalyse/resources/beispiel_textbasierter_kampf.png)
 
 Bei Online Versionen des Spiels werden Angriffe meistens automatisiert ausgeführt.
 An einem Beispiel der Seite http://www.aardwolf.com/ wird diese Art des Kampfsystems eingesetzt.
@@ -50,7 +50,7 @@ Zu den Erfahrungspunkten erhält der Spieler eine gewisse Anzahl an Gold.
 Die Anzahl der Erfahrungspunkte sowohl als auch die Menge an Gold ist abhängig von dem Level des
 Monsters.
 
-![Kampf_Ablauf](/resources/kamp_ablauf.png)
+![Kampf_Ablauf](marktanalyse/resources/kamp_ablauf.png)
 
 ## Levelsystem
 Für jede erfolgreich abgeschlossene Aufgabe oder Kampf erhält der Spieler Erfahrungspunkte (EP).

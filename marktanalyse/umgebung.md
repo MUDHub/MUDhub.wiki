@@ -14,10 +14,7 @@ Teil fast endlos erscheinende Spielwelten.
 Ein solcher Raum, hat speziell bei dem Spiel “Morgengrauen” bis zu sechs Ausgängen, Norden, Süden,
 Osten, Westen, Oben und Unten. Dabei legt der MUD-Master beim Erstellen der Spielwelt mit den
 Räumen fest, welche Ausgänge geschlossen sind, somit nicht vom Spieler passierbar und in welchen
-Raum die offenen Ausgänge führen ([siehe hier](design/prototype)). So kann ein Großer
-Raum wie eine Halle, durch zwei Räume realisiert werden, der vordere und der hintere Teil des
-Raumes. Der Spieler bewegt sich durch die Spielwelt indem er durch die Räume navigiert und kann so
-die Spielwelt entdecken.
+Raum die offenen Ausgänge führen. So kann ein Großer Raum wie eine Halle, durch zwei Räume realisiert werden, der vordere und der hintere Teil des Raumes. Der Spieler bewegt sich durch die Spielwelt indem er durch die Räume navigiert und kann so die Spielwelt entdecken.
 
 Der MUD-Master legt beim Anlegen eines Raumes fest, welche Ressource in den Raum sind oder kann
 eine Wahrscheinlichkeit festlegen, mit der eine Ressource erscheint, wenn ein Spieler den Raum
