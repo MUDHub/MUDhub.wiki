@@ -9,7 +9,7 @@ __Projekt__
 
 __Design__
 - Server
-  - [Abenteuer](abenteuer)
+  - [Abenteuer](serverAbenteuer)
 - Client
 - [Features](features)
 - [Charaktere](charaktere)
