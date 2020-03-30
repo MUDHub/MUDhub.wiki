@@ -31,6 +31,6 @@ Es besteht bei vielen MUDs die Möglichkeit auch nach Verlassen des Spiels zum v
 wieder zurück zu kehren. Dazu erstellt jeder Spieler beim erstmaligen Spielen ein Benutzername und
 ein dazugehöriges Password. Um bei Verlust des Passwords ein Neues zu bekommen, wird der Spieler
 aufgefordert eine E-Mail-Adresse einzugeben. Über diese E-Mail-Adresse kann der Spieler zu
-späterem Zeitpunkt ein neues Password bekommen.
+späterem Zeitpunkt ein neues Password bekommen. 
 
-![Login-Use-Case](/resources/login_Use_Case.png)
+![Login-Use-Case](marktanalyse/resources/login.png)

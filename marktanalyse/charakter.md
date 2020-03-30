@@ -39,7 +39,7 @@ zur gewählten Laufbahn des Charakters passen. Im Spiel Aardwolf gibt es vordefi
 Eigenschaften, für die jede Rasse unterschiedliche hohe Werte erhält. Hiermit werden einige Rassen
 für spezifische Klassen vorteilhafter.
 
-![Charakterauswahl-Use-Case_1](/resources/charakterauswahl_1_Use_Case.png)
+![Charakterauswahl-Use-Case_1](marktanalyse/resources/charakterauswahl_1_Use_Case.png)
 
 Bei “Morgengrauen” hingegen wird nun zu Beginn ausschließlich die Rasse gewählt. Jede Rasse
 befindet sich in der ihr zugeordneten Startgilde um eine entsprechende charakterspezifische
@@ -49,4 +49,4 @@ eigenen Fähigkeiten. Hier sind die unterschiedlichen Voraussetzungen zu erfüll
 Beschränkungen einzuhalten. So ist nicht jede Gilde für jede Rasse geeignet. Des Weiteren muss bei
 der Wahl der Gilde sowohl die Komplexität, als auch die Stärken und Schwächen.
 
-![Charakterauswahl-Use-Case_2](/resources/charakterauswahl_2_Use_Case.png)
+![Charakterauswahl-Use-Case_2](marktanalyse/resources/charakterauswahl_2_Use_Case.png)

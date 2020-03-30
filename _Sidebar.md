@@ -5,14 +5,15 @@
 __Projekt__
 - [Rollenverteilung](rollenverteilung)
 - [Testing Richtlinien](testing)
-- [Dokumentation Richtlinien(TODO)]()
+- [Dokumentation Richtlinien](dokumentation)
 
 __Design__
 - Server
-  - [Abenteuer](abenteuer)
+  - [Abenteuer](serverAbenteuer)
 - Client
 - [Features](features)
 - [Charaktere](charaktere)
+- [Rassen](rassen)
 - [Prototyp](prototype)
 
 __Markanalyse__
