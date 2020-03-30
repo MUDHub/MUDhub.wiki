@@ -15,7 +15,7 @@ Die einzelnen Projekte besitzen den Namespace:
 - **MUDhub.Core.Tests.\***: Ein xUnit Testprojekt, das die Klassenbibliothek Unitestet
 
 - **MUDhub.Server.\***: Der eigentliche ASPNET CORE (web) Server, Hostet die MUD Server und nutzt hierfür die Klassenbibliothek
-
- - TODO: Unter Namespaces beschreiben
+  
+  - TODO: Unter Namespaces beschreiben
 
 - **MUDhub.Server.Tests.\***(_optional_): Das xUnit Testprojekt für den Server, kann die API Schnittstellen Unittesten.
