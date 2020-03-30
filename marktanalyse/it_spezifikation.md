@@ -1,6 +1,6 @@
 # Übersicht über IT-Spezifikationen
 
-![Architektur](/resources/architektur.png)
+![Architektur](marktanalyse/resources/architektur.png)
 
 Klassische Mud Server bauen in der Regel auf das Telnet Protokoll auf. Das Telnet Protokoll ist ein
 Textorientiertes Protokoll, welches auf dem TCP-Protokoll aufbaut. Dadurch ist es ideal für die Idee
