@@ -9,6 +9,7 @@ __Projekt__
 
 __Design__
 - Server
+  - [Projekt Struktur](struktur)
   - [Abenteuer](serverAbenteuer)
 - Client
 - [Features](features)
