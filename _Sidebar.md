@@ -17,7 +17,7 @@ __Design__
 - [Rassen](rassen)
 - [Prototyp](prototype)
 
-__Markanalyse__
+__Marktanalyse__
 - [Allgemein](allgemein)
 - [Umgebung](umgebung)
 - [Inventar](inventar)
