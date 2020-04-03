@@ -18,6 +18,7 @@
 |Level (lvl)|Erreicht der Spieler das gesetzte Maximum an Erfahrungspunkt, so steigt er ein Level auf und die Erfahrungspunkte werden auf Null zurück gesetzt. Bei einem Level aufstieg kann der Spieler die Eigenschaften des Charakter verbessern.|
 |Monster or Beast (MOB)|Ein Nichtspieler-Charakter, dieser kann dem Spieler feindlich orientiert sein und ihn angreifen, wenn dieser den gleichen Raum betritt.|
 |MUD-Master|Erstellt und Konfiguriert den MUD, wird auch Dungeon-Master, Spiel-Master oder einfach nur Master genannt.|
+|MUDhub|Der Name des Servers auf dem mehrere MUD's vom MUD-Master erstellt werden können. Die Spieler melden sich zuerst auf MUDhub an bevor sie einem MUD beitreten.|
 |Multi User Dungeon (MUD)|Stellt das Universum dar in der die Geschichte spielt und die Spieler zusammen interagieren. Dabei werden mehrere MUD's auf einem Server gehostet.|
 |Non Player Charakter (NPC) |Diese Charakter werden vom Computer gesteuert und bevölkern die Spielwelt. Der Spieler kann , wenn vom MUD-Master gewollt, mit ihnen interagieren.|
 |Quests|Aufgaben die der Spieler erledigen kann, bei dem erfüllen eines Quests erhält er eine Belohnung in Form von Erfahrungspunkten, Gegenständen und/oder Goldmünzen.|
