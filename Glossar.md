@@ -24,6 +24,7 @@
 |Quests|Aufgaben die der Spieler erledigen kann, bei dem erfüllen eines Quests erhält er eine Belohnung in Form von Erfahrungspunkten, Gegenständen und/oder Goldmünzen.|
 |Raum|Die fiktive Welt wird in viele kleine Räume unterteilt. Der Spieler kann mit den Gegenständen und Spielern in einem Raum interagieren, jedoch nicht mit denen aus anderen Räumen. Er kann sich von dem Raum in dem er sich aktuell befindet in die umliegenden Räume bewegen, um sich so durch die Welt zu bewegen.|
 |Ressourcen|Ressourcen sind Objekte die der Spieler in der Welt einsammeln, von Monstern erbeuten oder sich durch Aufgaben/Quests verdienen kann. Eine Ressource ist ein Überbegriff für einen Gegenstand oder eine Ausrüstung.|
+|Userdaten|Die Userdaten sind die Informationen die zu einem Benutzer gespeichert werden, darunter auch die Charakter die bereits auf den MUD's von dem Benutzer erstellt wurden. Sie werden zum Beispiel beim Anmelden auf MUDhub Server geladen.|
 |Wertgegenstände|Die Wertgegenstände haben keinen besonderen Einfluss auf den Charakter. Der Spieler kann sie gegen Goldmünzen verkaufen.|
 
 <!-- |Abwehr|Die Abwehr ist eine Eigenschaft eines Charakters. Sie beschreibt wie viel Schaden der Charakter blockieren kann, wenn er angegriffen wird.|
