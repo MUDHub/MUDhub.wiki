@@ -7,6 +7,7 @@ __Projekt__
 - [Testing Richtlinien](testing)
 - [Dokumentation Richtlinien](dokumentation)
 - [Lastenheft](lastenheft)
+- [Pflichtenheft](pflichtenheft)
 
 __Design__
 - Server
