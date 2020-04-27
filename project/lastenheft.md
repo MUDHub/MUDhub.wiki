@@ -32,8 +32,7 @@ Das Produkt dient dem Endanwender zur Unterhaltung. Außerdem soll es möglich s
 |---------------|---------------------|---|---|
 | **/LF10/:**  | Benutzer Registrieren | Spieler | Jeder Spieler kann sich auf MUDhub registrieren indem er Passwort und E-Mail-Adresse angibt. |
 | **/LF20/:**  | MUD-Master Registrieren | MUD-Master, Serveradministrator | Möchte der Akteur als MUD-Master auf dem MUD-Server beitreten, muss dieser sich 	wie andere Spieler, als normaler Spieler registrieren. Anschließend kann ihm durch 	einen Serveradministrator die Rolle als MUD-Master gegeben werden. |
-| **/LF30/:**  | Benutzer einloggen | Spieler | Der Benutzer meldet sich auf MUDhub mit registrierter E-Mail-Adresse und Passwort 
-an. |
+| **/LF30/:**  | Benutzer einloggen | Spieler | Der Benutzer meldet sich auf MUDhub mit registrierter E-Mail-Adresse und Passwort an. |
 | **/LF40/:**  | MUD Beitreten | Spieler, MUD-Master des jeweiligen Spiels | Der Spieler kann sich nach Erstellung seines Kontos auf dem MUDhub Server einloggen. Dort erhält er eine Übersicht über alle verfügbaren (öffentlichen) Spiele und kann eine Beitrittsanfrage stellen, die der jeweilige MUD-Master dann annehmen kann. Anschließend gelangt er zur Charakterauswahl. |
 | **/LF50/:**  | Charakter erstellen | Spieler | Der Spieler hat die Option beim Betreten eines MUDs einen neuen Charakter zu erstellen. Beim erstmaligen Betreten des MUDs muss er einen neuen Charakter erstellen. Der Spieler erstellt einen individuellen Charakter mit eigenem Namen und kann sich eine Rasse aussuchen. |
 | **/LF60/:**  | Charakter auswählen | Spieler | Der Spieler wählt einen bestehenden Charakter aus, mit dem er den MUD betritt. |
@@ -48,17 +47,21 @@ an. |
 ## 6.2 Kann-Funktionen
 | Nummer        | Geschäftsprozess | Akteur | Beschreibung |
 |---------------|---------------------|---|---|
-| **/LF30/:**  |  |  |  |
-| **/LF40/:**  |  |  |  |
-| **/LF50/:**  |  |  |  |
-| **/LF60/:**  |  |  |  |
-| **/LF70/:**  |  |  |  |
-| **/LF80/:**  |  |  |  |
-| **/LF90/:**  |  |  |  |
-| **/LF100/:**  |  |  |  |
-| **/LF110/:**  |  |  |  |
-| **/LF120/:**  |  |  |  |
-| **/LF130/:**  |  |  |  |
+| **/LF140/:**  | Ressourcen erstellen | MUD-Master | Der MUD-Master kann eigene Gegenstände erstellen und diese ins Spiel miteinbringen. |
+| **/LF150/:**  | Ressourcen sammeln/erwerben | Charakter | Der Spieler besitzt verschieden Möglichkeiten Ressourcen zu bekommen:
+1.	Der Spieler kann Ressourcen aufsammeln, die in Räumen verteilt sind, durch die Interaktionskonsole mit z.B. dem Befehl „sammle 'Ressource' auf“. Ressourcen sind entweder direkt im Raum verteilt oder können als „Drop“ nach dem Besiegen von MODs vorhanden sein.
+2.	Der Spieler kann alternative Ressourcen auch über einen Händler mit der Spielewährung kaufen. Hierfür gibt es einen eigenen Dialog sobald mit dem Händler gesprochen wird.
+Die Ressourcen werden anschließendes im Inventar verstaut. |
+| **/LF160/:**  |  |  |  |
+| **/LF170/:**  |  |  |  |
+| **/LF180/:**  |  |  |  |
+| **/LF190/:**  |  |  |  |
+| **/LF200/:**  |  |  |  |
+| **/LF210/:**  |  |  |  |
+| **/LF220/:**  |  |  |  |
+| **/LF230/:**  |  |  |  |
+| **/LF240/:**  |  |  |  |
+| **/LF250/:**  |  |  |  |
 
 # 7 Produktdaten
 */LD10/:* Chatdaten
