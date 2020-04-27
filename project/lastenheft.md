@@ -32,7 +32,33 @@ Das Produkt dient dem Endanwender zur Unterhaltung. Außerdem soll es möglich s
 |---------------|---------------------|---|---|
 | **/LF10/:**  | Benutzer Registrieren | Spieler | Jeder Spieler kann sich auf MUDhub registrieren indem er Passwort und E-Mail-Adresse angibt. |
 | **/LF20/:**  | MUD-Master Registrieren | MUD-Master, Serveradministrator | Möchte der Akteur als MUD-Master auf dem MUD-Server beitreten, muss dieser sich 	wie andere Spieler, als normaler Spieler registrieren. Anschließend kann ihm durch 	einen Serveradministrator die Rolle als MUD-Master gegeben werden. |
+| **/LF30/:**  | Benutzer einloggen | Spieler | Der Benutzer meldet sich auf MUDhub mit registrierter E-Mail-Adresse und Passwort 
+an. |
+| **/LF40/:**  | MUD Beitreten | Spieler, MUD-Master des jeweiligen Spiels | Der Spieler kann sich nach Erstellung seines Kontos auf dem MUDhub Server einloggen. Dort erhält er eine Übersicht über alle verfügbaren (öffentlichen) Spiele und kann eine Beitrittsanfrage stellen, die der jeweilige MUD-Master dann annehmen kann. Anschließend gelangt er zur Charakterauswahl. |
+| **/LF50/:**  | Charakter erstellen | Spieler | Der Spieler hat die Option beim Betreten eines MUDs einen neuen Charakter zu erstellen. Beim erstmaligen Betreten des MUDs muss er einen neuen Charakter erstellen. Der Spieler erstellt einen individuellen Charakter mit eigenem Namen und kann sich eine Rasse aussuchen. |
+| **/LF60/:**  | Charakter auswählen | Spieler | Der Spieler wählt einen bestehenden Charakter aus, mit dem er den MUD betritt. |
+| **/LF70/:**  | Charakterrasse hinzufügen | MUD-Master | Der MUD-Master kann eigene Rassen erstellen und diese dem Spiel hinzufügen. |
+| **/LF80/:**  | Areas/Räume erstellen | MUD-Master | Der MUD-Master kann ein eigenes Raumsystem aufbauen und verschieden Spiele relevante Attribute wie, Beschreibungstexte, Raum betreten Nachricht, Gegenstände und Gegner hinzufügen, sodass der Raum individualisiert werden kann. |
+| **/LF90/:**  | Raum wechseln | Charakter | Der Spieler kann in der Interaktionskonsole einen Text, etwa wie „Gehe nach Norden“ eintippen und bewegt sich dadurch durch die Räume. Bewegen kann er sich in die 4 Himmelsrichtungen. |
+| **/LF100/:**  | Landschaften/Umgebung wechseln | Charakter | In bestimmten Räumen ist das Wechseln zwischen verschiedenen Raumsystemen/Ebenen/Gebieten möglich. |
+| **/LF110/:**  | Untersuchen | Charakter | Der Spieler tippt in die Interaktionskonsole einen Text ein, etwa wie „untersuche Raum“ und liest den Beschreibungstext des aktuellen Raums oder der Umgebung und wird über alle verfügbaren Interaktionen im Raum aufgeklärt. |
+| **/LF120/:**  | Globale Nachricht senden und empfangen | Charakter | In der Chatkonsole kann jederzeit während dem Spiel eine Nachricht an alle Spieler gesendet werden. Parallel werden einkommende Nachrichten empfangen und im Chatfenster angezeigt. |
+| **/LF130/:**  | Privatnachricht senden und empfangen | Charakter | In der Chatkonsole kann der Spieler private Nachrichten an einzelne Spieler senden und auch von anderen Spielern private Nachrichten empfangen. |
+
 ## 6.2 Kann-Funktionen
+| Nummer        | Geschäftsprozess | Akteur | Beschreibung |
+|---------------|---------------------|---|---|
+| **/LF30/:**  |  |  |  |
+| **/LF40/:**  |  |  |  |
+| **/LF50/:**  |  |  |  |
+| **/LF60/:**  |  |  |  |
+| **/LF70/:**  |  |  |  |
+| **/LF80/:**  |  |  |  |
+| **/LF90/:**  |  |  |  |
+| **/LF100/:**  |  |  |  |
+| **/LF110/:**  |  |  |  |
+| **/LF120/:**  |  |  |  |
+| **/LF130/:**  |  |  |  |
 
 # 7 Produktdaten
 */LD10/:* Chatdaten
