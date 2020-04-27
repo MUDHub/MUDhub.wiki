@@ -6,6 +6,7 @@ __Projekt__
 - [Rollenverteilung](rollenverteilung)
 - [Testing Richtlinien](testing)
 - [Dokumentation Richtlinien](dokumentation)
+- [Lastenheft](lastenheft)
 
 __Design__
 - Server
