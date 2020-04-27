@@ -48,10 +48,7 @@ Das Produkt dient dem Endanwender zur Unterhaltung. Außerdem soll es möglich s
 | Nummer        | Geschäftsprozess | Akteur | Beschreibung |
 |---------------|---------------------|---|---|
 | **/LF140/:**  | Ressourcen erstellen | MUD-Master | Der MUD-Master kann eigene Gegenstände erstellen und diese ins Spiel miteinbringen. |
-| **/LF150/:**  | Ressourcen sammeln/erwerben | Charakter | Der Spieler besitzt verschieden Möglichkeiten Ressourcen zu bekommen:
-1.	Der Spieler kann Ressourcen aufsammeln, die in Räumen verteilt sind, durch die Interaktionskonsole mit z.B. dem Befehl „sammle 'Ressource' auf“. Ressourcen sind entweder direkt im Raum verteilt oder können als „Drop“ nach dem Besiegen von MODs vorhanden sein.
-2.	Der Spieler kann alternative Ressourcen auch über einen Händler mit der Spielewährung kaufen. Hierfür gibt es einen eigenen Dialog sobald mit dem Händler gesprochen wird.
-Die Ressourcen werden anschließendes im Inventar verstaut. |
+| **/LF150/:**  | Ressourcen sammeln/erwerben | Charakter | Der Spieler besitzt verschieden Möglichkeiten Ressourcen zu bekommen: 1.	Der Spieler kann Ressourcen aufsammeln, die in Räumen verteilt sind, durch die Interaktionskonsole mit z.B. dem Befehl „sammle 'Ressource' auf“. Ressourcen sind entweder direkt im Raum verteilt oder können als „Drop“ nach dem Besiegen von MODs vorhanden sein. 2.	Der Spieler kann alternative Ressourcen auch über einen Händler mit der Spielewährung kaufen. Hierfür gibt es einen eigenen Dialog sobald mit dem Händler gesprochen wird. Die Ressourcen werden anschließendes im Inventar verstaut. |
 | **/LF160/:**  |  |  |  |
 | **/LF170/:**  |  |  |  |
 | **/LF180/:**  |  |  |  |
