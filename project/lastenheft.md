@@ -28,6 +28,10 @@ Das Produkt dient dem Endanwender zur Unterhaltung. Außerdem soll es möglich s
 
 # 6 Produktfunktionen
 ## 6.1 Muss-Funktionen
+| Nummer        | Geschäftsprozess | Akteur | Beschreibung |
+|---------------|---------------------|---|---|
+| **/LF10/:**  | Benutzer Registrieren | Spieler | Jeder Spieler kann sich auf MUDhub registrieren indem er Passwort und E-Mail-Adresse angibt. |
+| **/LF20/:**  | MUD-Master Registrieren | MUD-Master, Serveradministrator | Möchte der Akteur als MUD-Master auf dem MUD-Server beitreten, muss dieser sich 	wie andere Spieler, als normaler Spieler registrieren. Anschließend kann ihm durch 	einen Serveradministrator die Rolle als MUD-Master gegeben werden. |
 ## 6.2 Kann-Funktionen
 
 # 7 Produktdaten
