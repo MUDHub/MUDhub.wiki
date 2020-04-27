@@ -5,12 +5,19 @@ Später können zwei verschiedene Arten an Akteuren mit dem Spiel interagieren. 
 
 ## 1.1 Musskriterien
 •	Soll auf einem eigenen Server des Kunden lauffähig sein
+
 •	Möglichkeit der Interaktion von zwei verschiedenen Arten an Akteuren mit dem Spiel
+
 •	Registrierung und Anmeldung am Server mit Benutzername, Passwort und erstmalig einer E-Mailadresse
+
 •	Akteur MUD-Master soll MUD-Spiele anlegen und konfigurieren können
+
 •	Akteur MUD-Spieler soll den MUD-Spielen beitreten und spielen können
+
 •	Kommunikation der Spieler untereinander mit Hilfe einer Chatfunktion
+
 •	Bewegung durch Räume
+
 •	Sammeln von Ressourcen/Gegenständen und Interaktion mit diesen
 
 ## 1.2 Wunschkriterien
