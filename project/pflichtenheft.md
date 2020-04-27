@@ -93,11 +93,7 @@ Der MUD-Master und der MUD-Spieler interagieren mittels Browser mit dem MUD-Clie
 | **/LF200/:** | MOB’s und NPC‘s erstellen | MUD-Master | Der MUD-Master kann eigene MOB’s und NPC’s erstellen und diese in Räume setzen. |
 | **/LF210/:** | Erfahrungspunkte sammeln | Charakter | Der Spieler hat die Möglichkeit durch Kämpfe und Quests Erfahrungspunkte zu sammeln. |
 | **/LF220/:** | Levelaufstieg | Charakter | Durch Sammeln von Erfahrungspunkten steigt der Charakter auf. |
-| **/LF230/:** | Quests erstellen | MUD-Master | Der MUD-Master hat die Möglichkeit Quests zu erstellen. Dabei müssen verschiedene Parameter definiert werden: <br/>
--	Start-Trigger, welcher die Quest startet <br/>
--	Aktionen, die ausgeführt werden müssen <br/>
--	Abschluss-Trigger, welcher die Quest beendet <br/>
--	Belohnung |
+| **/LF230/:** | Quests erstellen | MUD-Master | Der MUD-Master hat die Möglichkeit Quests zu erstellen. Dabei müssen verschiedene Parameter definiert werden: <br/> -	Start-Trigger, welcher die Quest startet <br/> -	Aktionen, die ausgeführt werden müssen <br/> -	Abschluss-Trigger, welcher die Quest beendet <br/> -	Belohnung |
 | **/LF240/:** | Quest durchführen | MUD-Master, Charakter | Die Quests werden automatisiert gestartet und gesteuert. Die Quests werden durch vorkonfigurierte Trigger gesteuert. Die Spieler müssen dann verschiedene Aufgaben lösen, um die Quest zu erfüllen. |
 
 # 5 Produktdaten
