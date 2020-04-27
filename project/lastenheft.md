@@ -1,5 +1,18 @@
 # Allgemeine Daten
 
+| Gruppenname:           | MUDhub             |
+|------------------------|--------------------|
+| **Gruppenteilnehmer:** | Sven Stoll         |
+|                        | Paul Finkbeiner    |
+|                        | Stephan Uhl        |
+|                        | Mario Lang         |
+|                        | Benita Dietrich    |
+|                        | Marvin Schöller    |
+|                        | Moris Kotsch       |
+|------------------------|--------------------|
+| **Kunden:**            | Antonius van Hoof  |
+|                        | Charlotte Chichlow |
+
 # Einleitung
 Das vorliegende Lastenheft enthält die an das zu entwickelte Produkt gestellten Anforderungen. Es dient als Basis für die Vertragsgestaltung und bildet somit die Vorgabe für die Angebotserstellung. Mit den Anforderungen werden die Rahmenbedingungen für die Entwicklung festgelegt, die vom Auftragnehmer im Pflichtenheft detailliert ausgestaltet werden.
 
