@@ -12,7 +12,7 @@ Später können zwei verschiedene Arten an Akteuren mit dem Spiel interagieren. 
 Das Produkt dient dem Endanwender zur Unterhaltung. Außerdem soll es möglich sein in verschiedenen Gruppen zu kommunizieren. Die Architektur des Produktes soll Personen, mit den jeweiligen Berechtigungen, so viel Freiheiten bei der Spielgestaltung geben wie möglich.
 
 # Prduktübersicht
-![Produktübersicht](project/resources/Übersicht.png)
+![Produktübersicht](project/resources/produktuebersicht.png)
 
 # Produktfunktionen
 ## Muss-Funktionen
