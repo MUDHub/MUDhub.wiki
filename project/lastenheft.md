@@ -49,16 +49,16 @@ Das Produkt dient dem Endanwender zur Unterhaltung. Außerdem soll es möglich s
 |---------------|---------------------|---|---|
 | **/LF140/:**  | Ressourcen erstellen | MUD-Master | Der MUD-Master kann eigene Gegenstände erstellen und diese ins Spiel miteinbringen. |
 | **/LF150/:**  | Ressourcen sammeln/erwerben | Charakter | Der Spieler besitzt verschieden Möglichkeiten Ressourcen zu bekommen: <br/> <br/> 1.	Der Spieler kann Ressourcen aufsammeln, die in Räumen verteilt sind, durch die Interaktionskonsole mit z.B. dem Befehl „sammle 'Ressource' auf“. Ressourcen sind entweder direkt im Raum verteilt oder können als „Drop“ nach dem Besiegen von MODs vorhanden sein. <br/> <br/> 2.	Der Spieler kann alternative Ressourcen auch über einen Händler mit der Spielewährung kaufen. Hierfür gibt es einen eigenen Dialog sobald mit dem Händler gesprochen wird. <br/> <br/> Die Ressourcen werden anschließendes im Inventar verstaut. |
-| **/LF160/:**  |  |  |  |
-| **/LF170/:**  |  |  |  |
-| **/LF180/:**  |  |  |  |
-| **/LF190/:**  |  |  |  |
-| **/LF200/:**  |  |  |  |
-| **/LF210/:**  |  |  |  |
-| **/LF220/:**  |  |  |  |
-| **/LF230/:**  |  |  |  |
-| **/LF240/:**  |  |  |  |
-| **/LF250/:**  |  |  |  |
+| **/LF160/:**  | Inventar einsehen | Charakter | Dier Spieler kann mit mithilfe der Interaktionskonsole sein Inventar einsehen. |
+| **/LF170/:**  | Mit Ressourcen/Gegenstände interagieren | Charakter | Der Spieler kann einen Zaubertank oder anderen konsumierbaren Gegenstand verzehren und erhält für gewisse Zeit verschiedene Boni. Darüber hinaus können Ausrüstungen und Waffen ausgerüstet werden. |
+| **/LF180/:**  | Kämpfe in Räumen | Charakter, MOB | Der Spieler hat die Möglichkeit innerhalb von Räumen gegen MOBs zu kämpfen, diese Räume müssen dafür konfiguriert sein. Der Kampf kann innerhalb eines Raumes über die Interaktionskonsole mit einem Befehl wie z.B. „Kämpfe gegen <Gegner>“ gestartet werden und bekommt in der Interaktionskonsole den Ausgang des Kampfes mitgeteilt. |
+| **/LF190/:**  | Charakter stirbt | Charakter | Wenn ein Spieler stirbt, verliert er zufällig 33% seiner Ressourcen und wird in seinem Startraum wiedergeboren. |
+| **/LF200/:**  | MOB‘s erstellen | MUD-Master | Der MUD-Master kann eigene MOB’s  erstellen und diese in Räume setzen. |
+| **/LF210/:**  | Erfahrungspunkte sammeln | Charakter | Der Spieler hat die Möglichkeit durch Kämpfe und Quests Erfahrungspunkte zu sammeln. |
+| **/LF220/:**  | Levelaufstieg | Charakter | Durch Sammeln von Erfahrungspunkten steigt der Charakter auf. |
+| **/LF230/:**  | Quests erstellen | MUD-Master | Der MUD-Master hat die Möglichkeit Quests zu erstellen. Dabei müssen verschiedene Parameter definiert werden: <br/> -	Start-Trigger, welcher die Quest startet <br/> -	Aktionen, die ausgeführt werden müssen <br/> -	Abschluss-Trigger, welcher die Quest beendet <br/> -	Belohnung |
+| **/LF240/:**  | Quest durchführen | MUD-Master, Charakter | Die Quests werden automatisiert gestartet und gesteuert. Die Quests werden durch vorkonfigurierte Trigger gesteuert. Die Spieler müssen dann verschiedene Aufgaben lösen, um die Quest zu erfüllen. |
+| **/LF250/:**  | Mehrere Charaktere auf einem Server | Spieler | Es soll für einen MUD-Spieler möglich sein mehrere Charaktere innerhalb eines MUD’s 	spielen zu können. Außerdem ist es nicht möglich verschiedene Charaktere eines 	Spielers zur gleichen Zeit zu spielen. |
 
 # 7 Produktdaten
 */LD10/:* Chatdaten
