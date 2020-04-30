@@ -24,4 +24,4 @@ Die einzelnen Projekte besitzen den Namespace:
 
 ## Klassen Architektur
 
-![Klassen Architektur](design/server/resources/server_klassen_specs.png)
+![Klassen Architektur](ausgelagert/server/resources/server_klassen_specs.png)

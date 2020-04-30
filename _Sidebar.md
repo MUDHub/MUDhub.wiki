@@ -10,6 +10,9 @@ __Projekt__
 - [Pflichtenheft](pflichtenheft)
 
 __Design__
+- [Designentwurf](designentwurf)
+
+__Ausgelagert__
 - Server
   - [Projekt Struktur](struktur)
   - [Abenteuer](serverAbenteuer)

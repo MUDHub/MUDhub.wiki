@@ -17,7 +17,7 @@ Jeder Raum besitzt eine Beschreibung und eine “Enter-Message“, welche dem Sp
 eines Raumes angezeigt wird. Die Beschreibung wird dem Spieler angezeigt, sobald er sich in einem
 Raum über die Zugänge zu angrenzenden Räumen informieren möchte.
 
-![Konzept-Raum_Relation](design/resources/konzept_raum_relation.png)
+![Konzept-Raum_Relation](ausgelagert/resources/konzept_raum_relation.png)
 
 Um mehrere Räume zu einem Gebiet zu ordnen, werden
 Gebiete als zweidimensionales Array aufgefasst. In den
@@ -34,4 +34,4 @@ konfiguriert. Diese Möglichkeit wird es in dem Prototyp nicht
 geben. Nachdem sich ein Spieler eingeloggt hat, befindet sich er sich in einem durch den
 Programmierer erstellten MUD. Im Prototyp wird außerdem auf Unittests verzichtet.
 
-![Beispiel-Raum-Relation](design/resources/beispiel_raum_relation.png)
+![Beispiel-Raum-Relation](ausgelagert/resources/beispiel_raum_relation.png)
