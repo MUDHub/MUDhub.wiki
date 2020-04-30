@@ -123,14 +123,10 @@ Einen Einfluss auf die Funktionalität der Anwendung hat die Modularisierung nic
 ## 2.1 Äußerliche Funktionsmerkmale der Anwendung
 Die Webanwendung wird in 4 Top-Level Ansichten strukturiert: (vgl. 1.3.1)
 
--	Home-Ansicht
-Übersicht über bereits gespielte MUDs und verfügbare MUDs
--	Login-Ansicht
-Start-Ansicht für nicht authentifizierte Benutzer, um sich anzumelden oder zu registrieren
--	Konfigurations-Ansicht
-Konfigurationsmöglichkeit für MUD-Master, um MUDs zu erstellen und zu verwalten
--	Spiel-Ansicht
-Ansicht, über die das eigentliche Spielen in einem MUD abgebildet wird
+-	**Home-Ansicht:** Übersicht über bereits gespielte MUDs und verfügbare MUDs
+-	**Login-Ansicht:** Start-Ansicht für nicht authentifizierte Benutzer, um sich anzumelden oder zu registrieren
+-	**Konfigurations-Ansicht:** Konfigurationsmöglichkeit für MUD-Master, um MUDs zu erstellen und zu verwalten
+-	**Spiel-Ansicht:** Ansicht, über die das eigentliche Spielen in einem MUD abgebildet wird
 
 Innerhalb dieser Top-Level Ansichten existieren weitere, speziellere Ansichten, welche an den jeweiligen Anwendungsfall angepasst sind.
 
@@ -159,7 +155,7 @@ Bis auf kleine Ausnahmen, die im folgendem genannt werden, läuft der Login-Proz
 Es folgt nun eine genauere Betrachtung des Klassendiagrammes aus Kapitel 1.1.1.
 
 ### 3.1.1 Room & Area Models
-![Klassendiagramm - Room & Area Models](design/resources/klassendiagrammRoomAndAreasModels.png)
+![Klassendiagramm - Room & Area Models](design/resources/klassendiagrammRoomAndAreaModels.png)
 
 Eine Besonderheit bietet das Enum „LockType“ dieses definiert die verschiedenen Bedingungen, die an dem Wechsel zwischen Räumen gebunden sind. So kann zum Beispiel der Durchgang zwischen Raum X und Raum Y für „Elben“ (Enum CharacterRaceLook) gesperrt werden.
 
@@ -180,7 +176,7 @@ Nicht nur jeder Character soll ein eigenes Inventar besitzen, sondern noch zusä
 
 ## 3.2 Service & Manager Layer
 ### 3.2.1 Charakter- und Usermanagement
-![Klassendiagramm - Charactermanagement](design/resources/klassendiagrammCharactermanagement.png)
+![Klassendiagramm - Charactermanagement](design/resources/klassendiagrammCharaktermanagement.png)
 
 Die Klasse „LoginServiceOption“ enthält das Secret, das zur Erstellung des Tokens benötigt wird.
 
