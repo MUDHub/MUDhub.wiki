@@ -12,16 +12,6 @@ __Projekt__
 __Design__
 - [Designentwurf](designentwurf)
 
-__Ausgelagert__
-- Server
-  - [Projekt Struktur](struktur)
-  - [Abenteuer](serverAbenteuer)
-- Client
-- [Features](features)
-- [Charaktere](charaktere)
-- [Rassen](rassen)
-- [Prototyp](prototype)
-
 __Marktanalyse__
 - [Allgemein](allgemein)
 - [Umgebung](umgebung)
