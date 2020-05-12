@@ -1,4 +1,4 @@
-# Willkommen beim MUDhub wiki!
+# Willkommen beim MUDhub Wiki!
 
 Dieses Wiki dient dem Informationsfluss innerhalb der Projektgruppe durch den schnelle Zugriff auf sämtliche Projekt bezogenen Informationen. Dieses Wiki ist frei für jedermann zugänglich und besitzt keine gesicherten Bereiche.
 
