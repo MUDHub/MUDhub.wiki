@@ -170,9 +170,9 @@ Weiterreichende Logik, die API-Kommunikation sowie die SignalR-Schnittstelle wer
 ### 1.3.3 Modularisierung
 Für größere Applikationen bietet es sich in Angular an, die einzelnen Komponenten in Module zusammenzufassen. Diesen Prozess bezeichnet man als Modularisierung.
 
-In unserem Fall wird die gesamte Applikation in 5 Module gegliedert (App, Game, Home, Login und Configuration). Durch die Aufteilung in Module lassen sich Logik und Komponenten, welche zu einem großen Use-Cases gehören, bündeln und so logisch voneinander trennen.
+In unserem Fall wird die gesamte Applikation in 6 Module gegliedert (App, Game, Home, Login und Configuration, Shared). Durch die Aufteilung in Module lassen sich Logik und Komponenten, welche zu einem großen Use-Cases gehören, bündeln und so logisch voneinander trennen.
 
-Bei der Entwicklung des Front-End ist dadurch mehr Übersichtlichkeit gewährleistet. Ebenfalls wird durch die Trennung der Anwendungsbereiche, in einzelne Komponenten, die Fehlerbehandlung zum späteren Zeitpunkt erleichtert.
+Bei der Entwicklung des Front-End ist dadurch mehr Übersichtlichkeit gewährleistet. Ebenfalls wird durch die Trennung der Anwendungsbereiche in einzelne Komponenten, die Fehlerbehandlung zum späteren Zeitpunkt erleichtert und die Ladezeiten werden minimiert durch dynamische Nachladen.
 
 Einen Einfluss auf die Funktionalität der Anwendung hat die Modularisierung nicht.
 
