@@ -232,9 +232,29 @@ LiveUpdates in der Klasse „Character“ ist ein Kommentar, dort werden Daten g
 Nicht nur jeder Character soll ein eigenes Inventar besitzen, sondern noch zusätzlich jeder Raum ein Inventar. Damit ist sichergestellt, dass jedes Item zu jeder Zeit in einem Inventar ist.
 
 ## 3.2 Service & Manager Layer
-### 3.2.1 Charakter- und Usermanagement
+### 3.2.1 Charaktermanagement
 ![Klassendiagramm - Charactermanagement](design/resources/klassendiagrammCharaktermanagement.png)
 
 Die Klasse „LoginServiceOption“ enthält das Secret, das zur Erstellung des Tokens benötigt wird.
 
 Die Klasse „GameService“ kümmert sich um zeitliche Themen, z.B. ein Buff der 20 Sekunden anhält und danach wieder entfernt werden muss.
+
+### 3.2.2 Usermanagement
+![Klassendiagramm - Usermanagement](design/resources/klassendiagrammUsermanagement.png)
+
+Die Klasse „LoginService“ enthält das Secret, das zur Erstellung des Tokens benötigt wird. Die Klasse "UserManager" in Verbindung mit der Klasse "UserHelpers" kümmern sich um alle zu Verwaltendenden Eigenschaften eines Users.
+
+### 3.2.3 Itemmanagement
+![Klassendiagramm - Itemmanagement](design/resources/klassendiagrammItemmanagement.png)
+
+Die Klasse "ItemManager" kümmert sich um Anlegen, Aktualisieren und Löschen von Items. Die Klasse "InventoryService" ist für die Item-Instanzen zuständig.
+
+### 3.2.4 Gamemanagement
+![Klassendiagramm - Gamemanagement](design/resources/klassendiagrammGamemanagement.png)
+
+Die Klassen "MudManager" und "GameService" kümmern sich beide um die Verwaltug des Mud-Spiels.
+
+### 3.2.5 Gamemanagement
+![Klassendiagramm - Areamanagement](design/resources/klassendiagrammAreamanagement.png)
+
+In diesen Klassen können Räume, Umgebungen und Verbindungen Angelegt, Bearbeitet und Entfernt werden.
