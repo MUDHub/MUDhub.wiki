@@ -1,13 +1,13 @@
 # Impressum
 ## Angaben gemäß § 5 TMG
-Paul Finkbeiner 
+MUDhub Projektgruppe
 
 MUDhub Gruppe der DHBW Stuttgart Campus Horb
-Stuttgarter Straße 23
-72250 Freudenstadt
+Florianstraße 15
+72160 Horb am Neckar
 ## Kontakt
 
-E-Mail: i18011@hb.dhbw-stuttgart.de
+E-Mail: mail@hb.dhbw-stuttgart.de
 ## EU-Streitschlichtung
 Die Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung (OS) bereit:
 https://ec.europa.eu/consumers/odr.
