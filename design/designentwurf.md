@@ -238,8 +238,3 @@ Nicht nur jeder Character soll ein eigenes Inventar besitzen, sondern noch zusä
 Die Klasse „LoginServiceOption“ enthält das Secret, das zur Erstellung des Tokens benötigt wird.
 
 Die Klasse „GameService“ kümmert sich um zeitliche Themen, z.B. ein Buff der 20 Sekunden anhält und danach wieder entfernt werden muss.
-
-### 3.2.2 EventBroker
-![Klassendiagramm - EventBroker](design/resources/klassendiagrammEventBroker.png)
-
-Der Eventbroker aggregiert Spiele relevante Daten und kann diese aufbereitet an einen MudMaster schicken, damit dieser einen Livestatus seines aktuellen Spiels bekommen kann.
