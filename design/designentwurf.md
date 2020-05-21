@@ -44,40 +44,50 @@ Es wird eine RESTful API implementiert mit den passenden Methoden je nach Fall [
 Die User-Schnittstelle dient zur Verwaltung der Benutzer auf dem Server. Sie erfordert eine Authentifizierung und kann nur von Benutzern der Rolle „Admin“ konsumiert werden.
 
 */api/users*
+
 */api/users/:userid*
+
 */api/users/:userid/roles*
+
 */api/users/:userid/request*
 
 ### 1.2.2 Rooms API
 Die Rooms-Schnittstelle dient zur Verwaltung der Räume auf dem Server. Man kann ebenso die ItemInstances steuern.
 
 */api/rooms*
+
 */api/rooms/:roomid*
+
 */api/rooms/:roomid/iteminstances*
+
 */api/rooms/:roomid/iteminstances/:iteminstancesid*
 
 ### 1.2.3 Areas API
 Die Areas-Schnittstelle dient zur Verwaltung der Gebiete auf dem Server.
 
 */api/areas*
+
 */api/areas/:areaid*
 
 ### 1.2.4 Races API
 Die Races-Schnittstelle dient zur Verwaltung der Rassen auf dem Server.
 
 */api/races*
+
 */api/races/:raceid*
 
 ### 1.2.5 Classes API
 Die Classes-Schnittstelle dient zur Verwaltung der Klassen auf dem Server.
 
 */api/classes*
+
 */api/classes/:classid*
 
 ### 1.2.6 Items API
 Die Items-Schnittstelle dient zur Verwaltung der Items auf dem Server.
 
 */api/items*
+
 */api/items/:itemsid*
 
 ### 1.2.7 Image API
@@ -89,32 +99,44 @@ Die Image-Schnittstelle dient zur Verwaltung der Bilder auf dem Server.
 Die Connections-Schnittstelle dient zur Verwaltung der Verbindungen auf dem Server.
 
 */api/connections*
+
 */api/connections/:connectionid*
 
 ### 1.2.9 Character API
 Die Character-Schnittstelle dient zur Verwaltung der Charaktere auf dem Server.
 
 */api/characters*
+
 */api/characters/:charcterid*
 
 ### 1.2.10 Auth API
 Die Authentication-Schnittstelle dient zur Anmeldung und Registrierung von Benutzern am Server.
 
 */api/auth/login/*
+
 */api/auth/register/*
+
 */api/auth/reset/*
 
 ### 1.2.11 MUDs API
 Über die MUD-Schnittstelle lassen sich alle MUDs abfragen, sowie alle notwendigen Informationen zu einem speziellen MUD. Sie erfordert eine Authentifizierung und kann teilweise von allen Benutzern konsumiert werden.
 
 */api/muds/*
+
 */api/muds/:mudid/*
+
 */api/muds/:mudid/validate*
+
 */api/muds/:mudid/request*
+
 */api/muds/:mudid/request/:userid*
+
 */api/muds/:mudid/requestjoin*
+
 */api/muds/:mudid/start*
+
 */api/muds/:mudid/stop*
+
 */api/muds/:mudid/edit*
 
 ### 1.2.12 SignalR Contracts
